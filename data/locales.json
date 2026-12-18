@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:59.574Z",
+  "updatedAt": "2026-12-18T17:25:05.382Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -353,7 +353,7 @@
       "rubro": "Otros",
       "logo": "uploads/logos/yenny-mxt8q5wy.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
