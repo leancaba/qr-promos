@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:32:35.220Z",
+  "updatedAt": "2026-12-18T17:33:20.122Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -584,7 +584,12 @@
       "logo": "uploads/logos/pampero-mxt8qky4.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "Promo en efectivo / transferencia * 15 % dto para Diciembre *20 % dto para Enero.",
+          "descripcion": "Valida hasta el 31/1/2027."
+        }
+      ]
     },
     {
       "id": "shopping-futbol-club",
