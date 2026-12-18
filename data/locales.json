@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:06:34.507Z",
+  "updatedAt": "2026-12-18T17:06:43.954Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -279,8 +279,8 @@
       "id": "tucci",
       "nombre": "Tucci",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/20%20logo%20Tucci%20bahia%20blanca.webp?updatedAt=1748683062867",
+      "logo": "uploads/logos/tucci-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -288,8 +288,8 @@
       "id": "prune",
       "nombre": "Prüne",
       "rubro": "Zapaterías y Marroquinerías",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/39%20logo%20Pr%C3%BCne%20bahia%20blanca.webp?updatedAt=1748683070058",
+      "logo": "uploads/logos/prune-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -297,8 +297,8 @@
       "id": "panthera",
       "nombre": "Panthera",
       "rubro": "Joyería",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/94%20logo%20Panthera%20bahia%20blanca.webp?updatedAt=1748683087047",
+      "logo": "uploads/logos/panthera-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -306,8 +306,8 @@
       "id": "levi-s",
       "nombre": "Levi's",
       "rubro": "Moda Mujer, Moda Hombre",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/10%20logo%20levis%20bahia%20blanca.png?updatedAt=1742899726879",
+      "logo": "uploads/logos/levi-s-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -315,8 +315,8 @@
       "id": "julien",
       "nombre": "Julien",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/06%20logo%20julien%20bahia%20blanca.png?updatedAt=1742899726762",
+      "logo": "uploads/logos/julien-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -324,8 +324,8 @@
       "id": "holly",
       "nombre": "HOLLY",
       "rubro": "Hogar y Deco",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/52%20logo%20HOLLY%20bahia%20blanca.webp?updatedAt=1748683073938",
+      "logo": "uploads/logos/holly-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -333,8 +333,8 @@
       "id": "casabianca",
       "nombre": "Casabianca",
       "rubro": "Hogar y Deco",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/50%20logo%20Casabianca%20bahia%20blanca.webp?updatedAt=1748683073024",
+      "logo": "uploads/logos/casabianca-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -342,8 +342,8 @@
       "id": "aaron-pet-shop",
       "nombre": "Aaron Pet Shop",
       "rubro": "Otros",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/88%20logo%20Aaron%20Pet%20Shop%20bahia%20blanca.webp?updatedAt=1748683086872",
+      "logo": "uploads/logos/aaron-pet-shop-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": true,
       "promos": []
     },
@@ -351,8 +351,8 @@
       "id": "yenny",
       "nombre": "Yenny",
       "rubro": "Otros",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/95%20logo%20Yenny%20bahia%20blanca.webp?updatedAt=1748683088090",
+      "logo": "uploads/logos/yenny-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -360,8 +360,8 @@
       "id": "yagmour",
       "nombre": "Yagmour",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/22%20logo%20Yagmour%20bahia%20blanca.webp?updatedAt=1748683066106",
+      "logo": "uploads/logos/yagmour-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -369,8 +369,8 @@
       "id": "victor",
       "nombre": "Victor",
       "rubro": "Gastronomía",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/70%20logo%20Victor%20bahia%20blanca.webp?updatedAt=1748683079920",
+      "logo": "uploads/logos/victor-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -378,8 +378,8 @@
       "id": "shell",
       "nombre": "Shell",
       "rubro": "Servicios",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/86%20logo%20Shell%20bahia%20blanca.webp?updatedAt=1748683085887",
+      "logo": "uploads/logos/shell-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -387,8 +387,8 @@
       "id": "xl-extra-large",
       "nombre": "XL Extra Large",
       "rubro": "Zapaterías y Marroquinerías",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/41%20logo%20XL%20Extra%20Large%20bahia%20blanca.webp?updatedAt=1748683070842",
+      "logo": "uploads/logos/xl-extra-large-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -396,8 +396,8 @@
       "id": "ver",
       "nombre": "Ver",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/21%20logo%20Ver%20bahia%20blanca.webp?updatedAt=1748683066082",
+      "logo": "uploads/logos/ver-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -405,8 +405,8 @@
       "id": "trailcar-jeep",
       "nombre": "Trailcar Jeep",
       "rubro": "Automotores",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/102%20logo%20Trailcar%20Jeep%20bahia%20blanca.webp?updatedAt=1748683089350",
+      "logo": "uploads/logos/trailcar-jeep-mxt8q5wy.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
