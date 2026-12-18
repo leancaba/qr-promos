@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:15:53.565Z",
+  "updatedAt": "2026-12-18T17:15:58.879Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -110,7 +110,7 @@
       "rubro": "Automotores",
       "logo": "uploads/logos/corcel-citroen-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
