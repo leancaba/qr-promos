@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:44:28.321Z",
+  "updatedAt": "2026-12-18T17:44:45.811Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -280,15 +280,6 @@
       "nombre": "Tucci",
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/tucci-mxt8q5wy.png",
-      "logoUrl": "",
-      "oculto": true,
-      "promos": []
-    },
-    {
-      "id": "prune",
-      "nombre": "Prüne",
-      "rubro": "Zapaterías y Marroquinerías",
-      "logo": "uploads/logos/prune-mxt8q5wy.png",
       "logoUrl": "",
       "oculto": true,
       "promos": []
