@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:15.794Z",
+  "updatedAt": "2026-12-18T17:16:21.554Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -29,7 +29,7 @@
       "rubro": "Tecnología",
       "logo": "uploads/logos/cover-by-soul-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
