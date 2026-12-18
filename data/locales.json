@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:00:25.540Z",
+  "updatedAt": "2026-12-18T17:00:29.068Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -101,7 +101,7 @@
       "rubro": "Niños",
       "logo": "",
       "logoUrl": "https://ik.imagekit.io/bbps/logos/logo%20arturito.png?updatedAt=1752578641021",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
