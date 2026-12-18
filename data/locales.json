@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:53.030Z",
+  "updatedAt": "2026-12-18T17:16:58.120Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -227,7 +227,7 @@
       "rubro": "Hogar y Deco",
       "logo": "uploads/logos/esencia-de-los-artesanos-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
