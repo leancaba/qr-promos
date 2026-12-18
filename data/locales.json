@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:16.068Z",
+  "updatedAt": "2026-12-18T17:20:20.451Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -650,7 +650,7 @@
       "rubro": "Entretenimiento",
       "logo": "uploads/logos/modde-gaming-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
