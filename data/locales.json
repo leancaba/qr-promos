@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:23:58.352Z",
+  "updatedAt": "2026-12-18T17:24:02.677Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -434,7 +434,7 @@
       "rubro": "Belleza",
       "logo": "uploads/logos/skinhouse-lidherma-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
