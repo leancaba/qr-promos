@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:00:29.068Z",
+  "updatedAt": "2026-12-18T17:00:33.813Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -776,7 +776,7 @@
       "rubro": "Gastronomía",
       "logo": "",
       "logoUrl": "https://ik.imagekit.io/bbps/logos/71%20logo%20AutoMac%20bahia%20blanca.webp?updatedAt=1748683080059",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
