@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:06.681Z",
+  "updatedAt": "2026-12-18T17:16:15.794Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -200,7 +200,7 @@
       "rubro": "Automotores",
       "logo": "uploads/logos/corcel-peugeot-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
