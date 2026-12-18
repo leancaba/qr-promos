@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:14:08.769Z",
+  "updatedAt": "2026-12-18T17:14:12.111Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -128,7 +128,7 @@
       "rubro": "Moda Mujer, Moda Hombre, Zapaterías y Marroquinerías",
       "logo": "uploads/logos/cardon-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
