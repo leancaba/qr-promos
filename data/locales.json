@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:23:53.616Z",
+  "updatedAt": "2026-12-18T17:23:58.352Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -587,7 +587,7 @@
       "rubro": "Deporte Tiempo Libre",
       "logo": "uploads/logos/shopping-futbol-club-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
