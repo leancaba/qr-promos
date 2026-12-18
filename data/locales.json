@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:35.314Z",
+  "updatedAt": "2026-12-18T17:21:40.202Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -524,7 +524,7 @@
       "rubro": "Belleza",
       "logo": "uploads/logos/raffael-bertin-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
