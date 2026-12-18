@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:19.622Z",
+  "updatedAt": "2026-12-18T17:21:24.644Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -290,7 +290,7 @@
       "rubro": "Zapaterías y Marroquinerías",
       "logo": "uploads/logos/prune-mxt8q5wy.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
