@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:00:14.927Z",
+  "updatedAt": "2026-12-18T17:00:18.374Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -992,7 +992,7 @@
       "rubro": "Gastronomía",
       "logo": "",
       "logoUrl": "https://ik.imagekit.io/bbps/logos/57%20logo%20Aberdeen%20Angus%20bahia%20blanca.webp?updatedAt=1748683076497",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
