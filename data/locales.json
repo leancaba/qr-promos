@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:23:24.261Z",
+  "updatedAt": "2026-12-18T17:23:28.434Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -191,7 +191,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/santa-bohemia-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
