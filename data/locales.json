@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:25:05.382Z",
+  "updatedAt": "2026-12-18T17:25:29.839Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -902,7 +902,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/cipriano-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
