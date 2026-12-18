@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:44.386Z",
+  "updatedAt": "2026-12-18T17:20:46.657Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -119,7 +119,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/pato-pampa-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
@@ -578,7 +578,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/pampero-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
