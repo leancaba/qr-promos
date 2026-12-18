@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:18:12.865Z",
+  "updatedAt": "2026-12-18T17:18:17.655Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -758,7 +758,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/kosiuko-herencia-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
