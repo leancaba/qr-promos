@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:38.299Z",
+  "updatedAt": "2026-12-18T17:19:43.061Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -695,7 +695,7 @@
       "rubro": "Moda Hombre",
       "logo": "uploads/logos/maschio-vestire-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
