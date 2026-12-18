@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:18:22.744Z",
+  "updatedAt": "2026-12-18T17:18:27.607Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -767,7 +767,7 @@
       "rubro": "Automotores",
       "logo": "uploads/logos/lago-chevrolet-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
