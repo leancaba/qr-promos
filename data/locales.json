@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:27:36.619Z",
+  "updatedAt": "2026-12-18T17:28:52.733Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -987,12 +987,12 @@
       "oculto": false,
       "promos": [
         {
-          "titulo": "",
-          "descripcion": "Lomito Betos: Tomate, lechuga, queso y jamon + papas + vaso Mediano $ 18500- Grande $ 21500"
+          "titulo": "Lomito Betos",
+          "descripcion": "Tomate, lechuga, queso y jamon + papas + vaso Mediano $ 18500- Grande $ 21500"
         },
         {
-          "titulo": "",
-          "descripcion": "Lomo o mila al plato con jamon, queso y huevo c/ lechuga y tomate ò papas + vaso chico gaseosa $ 20000"
+          "titulo": "Lomo o mila al plato",
+          "descripcion": "con jamon, queso y huevo c/ lechuga y tomate ò papas + vaso chico gaseosa $ 20000"
         }
       ]
     },
