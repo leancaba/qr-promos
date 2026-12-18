@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:47.186Z",
+  "updatedAt": "2026-12-18T17:24:51.468Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -371,7 +371,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/victor-mxt8q5wy.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
