@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:29.317Z",
+  "updatedAt": "2026-12-18T17:24:33.337Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -236,7 +236,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/todomoda-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
