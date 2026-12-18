@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:20.451Z",
+  "updatedAt": "2026-12-18T17:20:26.014Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -173,7 +173,7 @@
       "rubro": "Deporte Outdoor",
       "logo": "uploads/logos/montagne-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
