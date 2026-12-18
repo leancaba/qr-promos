@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:15:01.219Z",
+  "updatedAt": "2026-12-18T17:15:03.634Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -668,7 +668,7 @@
       "rubro": "Entretenimiento",
       "logo": "uploads/logos/cinemacenter-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
@@ -929,7 +929,7 @@
       "rubro": "Niños",
       "logo": "uploads/logos/cheeky-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
