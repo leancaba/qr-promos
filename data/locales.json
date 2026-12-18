@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:00:21.850Z",
+  "updatedAt": "2026-12-18T17:00:25.540Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -983,7 +983,7 @@
       "rubro": "Automotores",
       "logo": "",
       "logoUrl": "https://ik.imagekit.io/bbps/arias.webp?updatedAt=1750899801475",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
