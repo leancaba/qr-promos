@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:22:24.630Z",
+  "updatedAt": "2026-12-18T17:22:29.000Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -506,7 +506,7 @@
       "rubro": "Hogar y Deco",
       "logo": "uploads/logos/royal-prestige-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
