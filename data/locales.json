@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:15.889Z",
+  "updatedAt": "2026-12-18T17:19:31.270Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -704,7 +704,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/markova-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
