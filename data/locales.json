@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:47.655Z",
+  "updatedAt": "2026-12-18T17:17:53.356Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -884,7 +884,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/isadora-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
