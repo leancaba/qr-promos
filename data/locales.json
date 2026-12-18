@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:18:17.655Z",
+  "updatedAt": "2026-12-18T17:18:22.744Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -731,7 +731,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/lacoste-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
