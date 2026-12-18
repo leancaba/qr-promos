@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:14:53.881Z",
+  "updatedAt": "2026-12-18T17:15:01.219Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -929,7 +929,7 @@
       "rubro": "Niños",
       "logo": "uploads/logos/cheeky-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
