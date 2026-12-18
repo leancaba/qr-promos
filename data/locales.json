@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:22.929Z",
+  "updatedAt": "2026-12-18T17:17:27.799Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -785,7 +785,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/havanna-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
