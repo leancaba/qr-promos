@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:22:29.000Z",
+  "updatedAt": "2026-12-18T17:22:34.083Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -479,7 +479,7 @@
       "rubro": "Entretenimiento",
       "logo": "uploads/logos/sacoa-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
