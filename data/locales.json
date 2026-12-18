@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:30.408Z",
+  "updatedAt": "2026-12-18T17:21:35.314Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -821,7 +821,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/queen-juana-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
