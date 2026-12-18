@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:44.940Z",
+  "updatedAt": "2026-12-18T17:21:49.233Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -542,7 +542,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/ramira-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
