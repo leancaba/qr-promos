@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:26:51.591Z",
+  "updatedAt": "2026-12-18T17:27:07.978Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -984,7 +984,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/betos-mxt8r5zi.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
