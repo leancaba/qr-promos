@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:06.115Z",
+  "updatedAt": "2026-12-18T17:20:11.211Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -686,7 +686,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/mcdonald-s-stand-de-postres-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
