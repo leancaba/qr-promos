@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:24.644Z",
+  "updatedAt": "2026-12-18T17:21:30.408Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -83,7 +83,7 @@
       "rubro": "Tecnología",
       "logo": "uploads/logos/punto-apple-bahia-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
