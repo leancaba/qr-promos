@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:07:03.436Z",
+  "updatedAt": "2026-12-18T17:07:12.159Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -684,8 +684,8 @@
       "id": "mcdonald-s-stand-de-postres",
       "nombre": "McDonald's Stand de Postres",
       "rubro": "Gastronomía",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/66%20logo%20McDonalds%20bahia%20blanca.webp?updatedAt=1748683079853",
+      "logo": "uploads/logos/mcdonald-s-stand-de-postres-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -693,8 +693,8 @@
       "id": "maschio-vestire",
       "nombre": "Maschio Vestire",
       "rubro": "Moda Hombre",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/26%20logo%20Maschio%20Vestire%20bahia%20blanca.webp?updatedAt=1748683066293",
+      "logo": "uploads/logos/maschio-vestire-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -702,8 +702,8 @@
       "id": "markova",
       "nombre": "Markova",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/12%20logo%20Markova%20bahia%20blanca.webp?updatedAt=1748683062846",
+      "logo": "uploads/logos/markova-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -711,8 +711,8 @@
       "id": "lovely-denim",
       "nombre": "Lovely Denim",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/11%20logo%20Lovely%20Denim%20bahia%20blanca.webp?updatedAt=1748683062931",
+      "logo": "uploads/logos/lovely-denim-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -720,8 +720,8 @@
       "id": "lemon-pie",
       "nombre": "Lemon Pie",
       "rubro": "Zapaterías y Marroquinerías",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/38%20logo%20Lemon%20Pie%20bahia%20blanca.webp?updatedAt=1748683070125",
+      "logo": "uploads/logos/lemon-pie-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -729,8 +729,8 @@
       "id": "lacoste",
       "nombre": "Lacoste",
       "rubro": "Moda Mujer, Moda Hombre",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/08%20logo%20lacoste%20bahia%20blanca.png?updatedAt=1742899726919",
+      "logo": "uploads/logos/lacoste-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -738,8 +738,8 @@
       "id": "mostaza",
       "nombre": "Mostaza",
       "rubro": "Gastronomía",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/67%20logo%20Mostaza%20bahia%20blanca.webp?updatedAt=1748683079849",
+      "logo": "uploads/logos/mostaza-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -747,8 +747,8 @@
       "id": "legacy",
       "nombre": "Legacy",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/09%20logo%20legacy%20bahia%20blanca.png?updatedAt=1742899726875",
+      "logo": "uploads/logos/legacy-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -756,8 +756,8 @@
       "id": "kosiuko-herencia",
       "nombre": "Kosiuko / Herencia",
       "rubro": "Moda Mujer, Moda Hombre",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/07%20logo%20kosiuko%20bahia%20blanca.png?updatedAt=1742899726731",
+      "logo": "uploads/logos/kosiuko-herencia-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -765,8 +765,8 @@
       "id": "lago-chevrolet",
       "nombre": "Lago Chevrolet",
       "rubro": "Automotores",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/chevrolet.webp?updatedAt=1750899801361",
+      "logo": "uploads/logos/lago-chevrolet-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -774,8 +774,8 @@
       "id": "automac",
       "nombre": "AutoMac",
       "rubro": "Gastronomía",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/71%20logo%20AutoMac%20bahia%20blanca.webp?updatedAt=1748683080059",
+      "logo": "uploads/logos/automac-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": true,
       "promos": []
     },
@@ -783,8 +783,8 @@
       "id": "havanna",
       "nombre": "Havanna",
       "rubro": "Gastronomía",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/65%20logo%20Havanna%20bahia%20blanca.webp?updatedAt=1748683078799",
+      "logo": "uploads/logos/havanna-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -792,8 +792,8 @@
       "id": "homo-ludens",
       "nombre": "Homo Ludens",
       "rubro": "Entretenimiento",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/47%20logo%20Homo%20Ludens%20bahia%20blanca.webp?updatedAt=1748683073099",
+      "logo": "uploads/logos/homo-ludens-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -801,8 +801,8 @@
       "id": "grisino",
       "nombre": "Grisino",
       "rubro": "Niños",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/30%20logo%20Grisino%20bahia%20blanca.webp?updatedAt=1748683068370",
+      "logo": "uploads/logos/grisino-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -810,8 +810,8 @@
       "id": "bahia-automotores-fiat",
       "nombre": "Bahía Automotores Fiat",
       "rubro": "Automotores",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/fiat.webp?updatedAt=1750899801201",
+      "logo": "uploads/logos/bahia-automotores-fiat-mxt8qrof.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
