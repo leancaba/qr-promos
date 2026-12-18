@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:00:10.770Z",
+  "updatedAt": "2026-12-18T17:00:14.927Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -344,7 +344,7 @@
       "rubro": "Otros",
       "logo": "",
       "logoUrl": "https://ik.imagekit.io/bbps/logos/88%20logo%20Aaron%20Pet%20Shop%20bahia%20blanca.webp?updatedAt=1748683086872",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
