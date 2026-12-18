@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:25:53.003Z",
+  "updatedAt": "2026-12-18T17:26:27.606Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -443,7 +443,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/terra-pizzas-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
