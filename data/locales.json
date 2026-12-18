@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:32:16.983Z",
+  "updatedAt": "2026-12-18T17:32:35.220Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -583,7 +583,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/pampero-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
