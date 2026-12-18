@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:14:12.111Z",
+  "updatedAt": "2026-12-18T17:14:23.783Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -965,7 +965,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/big-six-mxt8r5zi.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
