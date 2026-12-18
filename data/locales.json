@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:53.356Z",
+  "updatedAt": "2026-12-18T17:17:58.685Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -641,7 +641,7 @@
       "rubro": "Joyería",
       "logo": "uploads/logos/joyeria-santarelli-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
