@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:23:36.854Z",
+  "updatedAt": "2026-12-18T17:23:41.586Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -461,7 +461,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/selu-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
