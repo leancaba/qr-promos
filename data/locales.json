@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:22:10.921Z",
+  "updatedAt": "2026-12-18T17:22:20.411Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -515,7 +515,7 @@
       "rubro": "Deporte Outdoor",
       "logo": "uploads/logos/risk-point-outdoor-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
