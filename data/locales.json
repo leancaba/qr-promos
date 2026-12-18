@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:17.845Z",
+  "updatedAt": "2026-12-18T17:24:22.205Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -560,7 +560,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/the-coffee-store-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
