@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:27:07.978Z",
+  "updatedAt": "2026-12-18T17:27:36.619Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -985,7 +985,16 @@
       "logo": "uploads/logos/betos-mxt8r5zi.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "",
+          "descripcion": "Lomito Betos: Tomate, lechuga, queso y jamon + papas + vaso Mediano $ 18500- Grande $ 21500"
+        },
+        {
+          "titulo": "",
+          "descripcion": "Lomo o mila al plato con jamon, queso y huevo c/ lechuga y tomate ò papas + vaso chico gaseosa $ 20000"
+        }
+      ]
     },
     {
       "id": "arias-hermanos-volkswagen",
