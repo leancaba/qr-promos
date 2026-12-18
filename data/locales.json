@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:26.014Z",
+  "updatedAt": "2026-12-18T17:20:30.210Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -740,7 +740,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/mostaza-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
