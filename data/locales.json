@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:51.468Z",
+  "updatedAt": "2026-12-18T17:24:55.729Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -389,7 +389,7 @@
       "rubro": "Zapaterías y Marroquinerías",
       "logo": "uploads/logos/xl-extra-large-mxt8q5wy.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
