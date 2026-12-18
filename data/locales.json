@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:33.337Z",
+  "updatedAt": "2026-12-18T17:24:37.934Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -452,7 +452,7 @@
       "rubro": "Tecnología",
       "logo": "uploads/logos/the-skin-store-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
