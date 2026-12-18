@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:30.415Z",
+  "updatedAt": "2026-12-18T17:16:32.693Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -875,7 +875,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/doja-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
@@ -893,7 +893,7 @@
       "rubro": "Belleza",
       "logo": "uploads/logos/don-telmo-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
