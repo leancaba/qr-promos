@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:36.156Z",
+  "updatedAt": "2026-12-18T17:19:38.299Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -623,7 +623,7 @@
       "rubro": "Joyería",
       "logo": "uploads/logos/mas-que-plata-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
@@ -659,7 +659,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/mcdonald-s-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
