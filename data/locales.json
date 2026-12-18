@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:14:23.783Z",
+  "updatedAt": "2026-12-18T17:14:28.365Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -947,7 +947,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/break-and-rest-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
