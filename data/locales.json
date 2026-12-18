@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:55.729Z",
+  "updatedAt": "2026-12-18T17:24:59.574Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -362,7 +362,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/yagmour-mxt8q5wy.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
