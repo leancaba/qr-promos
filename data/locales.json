@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:11.211Z",
+  "updatedAt": "2026-12-18T17:20:16.068Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -425,7 +425,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/mega-lab-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
