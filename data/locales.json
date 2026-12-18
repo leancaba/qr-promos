@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:22:20.411Z",
+  "updatedAt": "2026-12-18T17:22:24.630Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -416,7 +416,7 @@
       "rubro": "Belleza",
       "logo": "uploads/logos/rouge-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
