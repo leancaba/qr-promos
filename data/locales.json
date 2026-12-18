@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:43.061Z",
+  "updatedAt": "2026-12-18T17:19:53.547Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -623,7 +623,7 @@
       "rubro": "Joyería",
       "logo": "uploads/logos/mas-que-plata-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
