@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:25:29.839Z",
+  "updatedAt": "2026-12-18T17:25:53.003Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -903,7 +903,12 @@
       "logo": "uploads/logos/cipriano-mxt8qylx.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "",
+          "descripcion": "Promoción exclusiva para los participantes de la carrera: 20% de descuento en toda la carta abonando en efectivo."
+        }
+      ]
     },
     {
       "id": "carey",
