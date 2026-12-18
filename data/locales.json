@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:21.554Z",
+  "updatedAt": "2026-12-18T17:16:27.167Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -866,7 +866,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/desiderata-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
