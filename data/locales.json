@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:18:08.206Z",
+  "updatedAt": "2026-12-18T17:18:12.865Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -182,7 +182,7 @@
       "rubro": "Moda Mujer, Moda Hombre, Niños",
       "logo": "uploads/logos/kevingston-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
