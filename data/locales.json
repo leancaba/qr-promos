@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:39.494Z",
+  "updatedAt": "2026-12-18T17:16:45.094Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -218,7 +218,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/eco-doc-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
