@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:49.233Z",
+  "updatedAt": "2026-12-18T17:21:55.243Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -569,7 +569,7 @@
       "rubro": "Niños",
       "logo": "uploads/logos/ramira-chulas-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
