@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:22.205Z",
+  "updatedAt": "2026-12-18T17:24:24.229Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -407,7 +407,7 @@
       "rubro": "Automotores",
       "logo": "uploads/logos/trailcar-jeep-mxt8q5wy.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
@@ -560,7 +560,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/the-coffee-store-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
