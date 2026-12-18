@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:37.325Z",
+  "updatedAt": "2026-12-18T17:17:42.588Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -794,7 +794,7 @@
       "rubro": "Entretenimiento",
       "logo": "uploads/logos/homo-ludens-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
