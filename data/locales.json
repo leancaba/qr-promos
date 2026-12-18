@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:53.547Z",
+  "updatedAt": "2026-12-18T17:19:55.933Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -533,7 +533,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/melocoton-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
@@ -623,7 +623,7 @@
       "rubro": "Joyería",
       "logo": "uploads/logos/mas-que-plata-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
