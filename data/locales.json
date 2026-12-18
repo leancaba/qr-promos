@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:32.122Z",
+  "updatedAt": "2026-12-18T17:17:37.325Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -920,7 +920,7 @@
       "rubro": "Hipermercado",
       "logo": "uploads/logos/hiper-cooperativa-obrera-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
