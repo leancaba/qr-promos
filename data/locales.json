@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:24:02.677Z",
+  "updatedAt": "2026-12-18T17:24:13.333Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -209,7 +209,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/tarjeta-bbps-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
