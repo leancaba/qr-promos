@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:22:34.083Z",
+  "updatedAt": "2026-12-18T17:23:24.261Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -488,7 +488,7 @@
       "rubro": "Tecnología",
       "logo": "uploads/logos/samsung-store-mxt8qdns.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
