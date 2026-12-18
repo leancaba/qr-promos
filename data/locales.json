@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:44:45.811Z",
+  "updatedAt": "2026-12-18T17:48:26.819Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -432,7 +432,7 @@
       "id": "terra-pizzas",
       "nombre": "Tijeritas",
       "rubro": "Belleza",
-      "logo": "",
+      "logo": "uploads/logos/tijeritas-mxta5m84pc0.webp",
       "logoUrl": "",
       "oculto": false,
       "promos": [
