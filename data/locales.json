@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:02.495Z",
+  "updatedAt": "2026-12-18T17:17:07.178Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -848,7 +848,7 @@
       "rubro": "Deporte Outdoor",
       "logo": "uploads/logos/ferreira-sport-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
