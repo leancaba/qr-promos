@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:28:52.733Z",
+  "updatedAt": "2026-12-18T17:32:16.983Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -439,15 +439,15 @@
     },
     {
       "id": "terra-pizzas",
-      "nombre": "Terra Pizzas",
-      "rubro": "Gastronomía",
-      "logo": "uploads/logos/terra-pizzas-mxt8qdns.png",
+      "nombre": "Tijeritas",
+      "rubro": "Belleza",
+      "logo": "",
       "logoUrl": "",
       "oculto": false,
       "promos": [
         {
-          "titulo": "",
-          "descripcion": "Medio día de descuento en cualquier  combo 10 % de descuento con cualquier modo de pago"
+          "titulo": "15% en servicios (con cualquier método de pago) para los inscriptos.",
+          "descripcion": ""
         }
       ]
     },
