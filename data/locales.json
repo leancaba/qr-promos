@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:48.664Z",
+  "updatedAt": "2026-12-18T17:20:52.958Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -614,7 +614,7 @@
       "rubro": "Belleza",
       "logo": "uploads/logos/parfumerie-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
