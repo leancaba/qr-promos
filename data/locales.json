@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:18.161Z",
+  "updatedAt": "2026-12-18T17:17:22.929Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -803,7 +803,7 @@
       "rubro": "Niños",
       "logo": "uploads/logos/grisino-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
