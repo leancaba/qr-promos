@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:01.046Z",
+  "updatedAt": "2026-12-18T17:19:05.879Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -713,7 +713,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/lovely-denim-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
