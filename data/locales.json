@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:13:54.245Z",
+  "updatedAt": "2026-12-18T17:13:58.785Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -812,7 +812,7 @@
       "rubro": "Automotores",
       "logo": "uploads/logos/bahia-automotores-fiat-mxt8qrof.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
