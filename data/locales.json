@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:23:49.336Z",
+  "updatedAt": "2026-12-18T17:23:53.616Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -380,7 +380,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/shell-mxt8q5wy.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
