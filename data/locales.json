@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:14:38.755Z",
+  "updatedAt": "2026-12-18T17:14:44.244Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -911,7 +911,7 @@
       "rubro": "Joyería",
       "logo": "uploads/logos/carey-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
