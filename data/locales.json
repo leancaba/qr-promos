@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:05.879Z",
+  "updatedAt": "2026-12-18T17:19:11.570Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -245,7 +245,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/madison-brew-station-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
