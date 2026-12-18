@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:30.210Z",
+  "updatedAt": "2026-12-18T17:20:34.952Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -65,7 +65,7 @@
       "rubro": "Moda Hombre",
       "logo": "uploads/logos/mundo-outdoor-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
