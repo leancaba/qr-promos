@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:14:49.305Z",
+  "updatedAt": "2026-12-18T17:14:53.881Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -155,7 +155,7 @@
       "rubro": "Otros",
       "logo": "uploads/logos/charlies-candy-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
