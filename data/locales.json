@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:12.908Z",
+  "updatedAt": "2026-12-18T17:17:18.161Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -254,7 +254,7 @@
       "rubro": "Zapaterías y Marroquinerías",
       "logo": "uploads/logos/grimoldi-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
