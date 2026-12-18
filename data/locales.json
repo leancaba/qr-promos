@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:48.520Z",
+  "updatedAt": "2026-12-18T17:16:53.030Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -830,7 +830,7 @@
       "rubro": "Juguetería",
       "logo": "uploads/logos/el-mundo-del-juguete-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
