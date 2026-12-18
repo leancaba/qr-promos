@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:58.120Z",
+  "updatedAt": "2026-12-18T17:17:02.495Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -11,7 +11,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/eva-miller-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
