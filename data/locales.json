@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:26:27.606Z",
+  "updatedAt": "2026-12-18T17:26:51.591Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -444,7 +444,12 @@
       "logo": "uploads/logos/terra-pizzas-mxt8qdns.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "",
+          "descripcion": "Medio día de descuento en cualquier  combo 10 % de descuento con cualquier modo de pago"
+        }
+      ]
     },
     {
       "id": "the-skin-store",
