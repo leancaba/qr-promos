@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:55.243Z",
+  "updatedAt": "2026-12-18T17:22:10.921Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -551,7 +551,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/rapipago-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
