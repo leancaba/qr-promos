@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:33:20.122Z",
+  "updatedAt": "2026-12-18T17:44:28.321Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -605,15 +605,6 @@
       "nombre": "Petit Rainbow",
       "rubro": "Hogar y Deco",
       "logo": "uploads/logos/petit-rainbow-mxt8qky4.png",
-      "logoUrl": "",
-      "oculto": true,
-      "promos": []
-    },
-    {
-      "id": "pronto-wash",
-      "nombre": "Pronto Wash",
-      "rubro": "Servicios",
-      "logo": "uploads/logos/pronto-wash-mxt8qky4.png",
       "logoUrl": "",
       "oculto": true,
       "promos": []
