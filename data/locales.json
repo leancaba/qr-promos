@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:21:15.129Z",
+  "updatedAt": "2026-12-18T17:21:19.622Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -605,7 +605,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/pronto-wash-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
