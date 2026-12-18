@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:06:43.954Z",
+  "updatedAt": "2026-12-18T17:06:53.992Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -414,8 +414,8 @@
       "id": "rouge",
       "nombre": "Rouge",
       "rubro": "Belleza",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/76%20logo%20Rouge%20bahia%20blanca.webp?updatedAt=1748683083174",
+      "logo": "uploads/logos/rouge-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -423,8 +423,8 @@
       "id": "mega-lab",
       "nombre": "Mega Lab",
       "rubro": "Servicios",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/81%20logo%20Mega%20Lab%20bahia%20blanca.webp?updatedAt=1748683083558",
+      "logo": "uploads/logos/mega-lab-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -432,8 +432,8 @@
       "id": "skinhouse-lidherma",
       "nombre": "Skinhouse Lidherma",
       "rubro": "Belleza",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/77%20logo%20Skinhouse%20Lidherma%20bahia%20blanca.webp?updatedAt=1748683083239",
+      "logo": "uploads/logos/skinhouse-lidherma-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -441,8 +441,8 @@
       "id": "terra-pizzas",
       "nombre": "Terra Pizzas",
       "rubro": "Gastronomía",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/68%20logo%20Terra%20Pizzas%20bahia%20blanca.webp?updatedAt=1748683080001",
+      "logo": "uploads/logos/terra-pizzas-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -450,8 +450,8 @@
       "id": "the-skin-store",
       "nombre": "The Skin Store",
       "rubro": "Tecnología",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/108%20logo%20The%20Skin%20Store%20bahia%20blanca.webp?updatedAt=1748685229471",
+      "logo": "uploads/logos/the-skin-store-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -459,8 +459,8 @@
       "id": "selu",
       "nombre": "Selú",
       "rubro": "Moda Mujer, Moda Hombre",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/18%20logo%20Sel%C3%BA%20bahia%20blanca.webp?updatedAt=1748683062861",
+      "logo": "uploads/logos/selu-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -468,8 +468,8 @@
       "id": "septimo",
       "nombre": "Séptimo",
       "rubro": "Deporte Outdoor",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/35%20logo%20S%C3%A9ptimo%20bahia%20blanca.webp?updatedAt=1748683070016",
+      "logo": "uploads/logos/septimo-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -477,8 +477,8 @@
       "id": "sacoa",
       "nombre": "Sacoa",
       "rubro": "Entretenimiento",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/49%20logo%20Sacoa%20bahia%20blanca.webp?updatedAt=1748683073140",
+      "logo": "uploads/logos/sacoa-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -486,8 +486,8 @@
       "id": "samsung-store",
       "nombre": "Samsung Store",
       "rubro": "Tecnología",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/44%20logo%20Samsung%20Store%20bahia%20blanca.webp?updatedAt=1748683072134",
+      "logo": "uploads/logos/samsung-store-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -495,8 +495,8 @@
       "id": "sapem",
       "nombre": "Sapem",
       "rubro": "Servicios",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/85%20logo%20Sapem%20bahia%20blanca.webp?updatedAt=1748683084933",
+      "logo": "uploads/logos/sapem-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -504,8 +504,8 @@
       "id": "royal-prestige",
       "nombre": "Royal Prestige",
       "rubro": "Hogar y Deco",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/55%20logo%20Royal%20Prestige%20bahia%20blanca.webp?updatedAt=1748683075556",
+      "logo": "uploads/logos/royal-prestige-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -513,8 +513,8 @@
       "id": "risk-point-outdoor",
       "nombre": "Risk Point Outdoor",
       "rubro": "Deporte Outdoor",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/33%20logo%20Risk%20Point%20Outdoor%20bahia%20blanca.webp?updatedAt=1748683068648",
+      "logo": "uploads/logos/risk-point-outdoor-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -522,8 +522,8 @@
       "id": "raffael-bertin",
       "nombre": "Raffael Bertin",
       "rubro": "Belleza",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/74%20logo%20Raffael%20Bertin%20bahia%20blanca.webp?updatedAt=1748683080160",
+      "logo": "uploads/logos/raffael-bertin-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -531,8 +531,8 @@
       "id": "melocoton",
       "nombre": "Melocotón",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/13%20logo%20Melocot%C3%B3n%20bahia%20blanca.webp?updatedAt=1748683062947",
+      "logo": "uploads/logos/melocoton-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
@@ -540,8 +540,8 @@
       "id": "ramira",
       "nombre": "Ramira",
       "rubro": "Moda Mujer",
-      "logo": "",
-      "logoUrl": "https://ik.imagekit.io/bbps/logos/17%20logo%20Ramira%20bahia%20blanca.webp?updatedAt=1748683062946",
+      "logo": "uploads/logos/ramira-mxt8qdns.png",
+      "logoUrl": "",
       "oculto": false,
       "promos": []
     },
