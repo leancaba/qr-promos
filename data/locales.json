@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:13:58.785Z",
+  "updatedAt": "2026-12-18T17:14:03.036Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -956,7 +956,7 @@
       "rubro": "Servicios",
       "logo": "uploads/logos/banco-credicoop-mxt8r5zi.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
