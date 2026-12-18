@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:19:11.570Z",
+  "updatedAt": "2026-12-18T17:19:15.889Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -164,7 +164,7 @@
       "rubro": "Hogar y Deco",
       "logo": "uploads/logos/made-deco-mxt8pymj.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
