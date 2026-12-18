@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:15:50.947Z",
+  "updatedAt": "2026-12-18T17:15:53.565Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -74,7 +74,7 @@
       "rubro": "Belleza",
       "logo": "uploads/logos/city-girl-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
@@ -902,7 +902,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/cipriano-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
