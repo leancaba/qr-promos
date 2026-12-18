@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:34.952Z",
+  "updatedAt": "2026-12-18T17:20:39.700Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -632,7 +632,7 @@
       "rubro": "Otros",
       "logo": "uploads/logos/optica-ventura-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
