@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:20:01.443Z",
+  "updatedAt": "2026-12-18T17:20:06.115Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -677,7 +677,7 @@
       "rubro": "Niños",
       "logo": "",
       "logoUrl": "https://ik.imagekit.io/bbps/logos/31%20logo%20Mimo%20%26%20Co%20bahia%20blanca.webp?updatedAt=1748683068369",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
