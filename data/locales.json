@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:14:28.365Z",
+  "updatedAt": "2026-12-18T17:14:32.578Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1028,7 +1028,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/brutto-pastificio-mxt8r5zi.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     }
   ]
