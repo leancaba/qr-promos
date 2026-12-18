@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:00:18.374Z",
+  "updatedAt": "2026-12-18T17:00:21.850Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1019,7 +1019,7 @@
       "rubro": "Moda Hombre",
       "logo": "",
       "logoUrl": "https://ik.imagekit.io/bbps/logos/24%20logo%20Al%20Alba%20bahia%20blanca.webp?updatedAt=1748683066115",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
