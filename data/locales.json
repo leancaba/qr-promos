@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:42.588Z",
+  "updatedAt": "2026-12-18T17:17:47.655Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -38,7 +38,7 @@
       "rubro": "Otros",
       "logo": "uploads/logos/infinit-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
