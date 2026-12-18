@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:18:51.685Z",
+  "updatedAt": "2026-12-18T17:19:01.046Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -47,7 +47,7 @@
       "rubro": "Otros",
       "logo": "uploads/logos/loot-comic-local-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
