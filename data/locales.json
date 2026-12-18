@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:45.094Z",
+  "updatedAt": "2026-12-18T17:16:48.520Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -857,7 +857,7 @@
       "rubro": "Entretenimiento",
       "logo": "uploads/logos/el-desvio-mxt8qylx.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
