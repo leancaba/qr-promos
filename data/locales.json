@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:23:45.463Z",
+  "updatedAt": "2026-12-18T17:23:49.336Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -137,7 +137,7 @@
       "rubro": "Zapaterías y Marroquinerías",
       "logo": "uploads/logos/sestina-mxt8pr70.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": []
     },
     {
