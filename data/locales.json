@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:05:20.616Z",
+  "updatedAt": "2026-12-22T18:06:31.607Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -107,7 +107,16 @@
       "logo": "uploads/logos/arturito-mxt8pr70.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "PERCHERITO FELIZ",
+          "descripcion": "✅ Pollera microtul con cintura brillos Desde 1 a 10 años. 40%OFF = $25.000"
+        },
+        {
+          "titulo": "PERCHERITO FELIZ",
+          "descripcion": "✅ 2 prendas x $30.000 Bodies de 3 a 24 meses. Remeras de 1 a 10 años."
+        }
+      ]
     },
     {
       "id": "corcel-citroen",
