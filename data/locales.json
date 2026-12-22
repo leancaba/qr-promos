@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:07:14.519Z",
+  "updatedAt": "2026-12-22T19:42:58.589Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1079,6 +1079,15 @@
           "descripcion": "No acumulable con otras promociones"
         }
       ]
+    },
+    {
+      "id": "erra-pizzas-mxz40",
+      "nombre": "erra Pizzas",
+      "rubro": "",
+      "logo": "",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": []
     }
   ]
 }
