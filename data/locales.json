@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:53:02.726Z",
+  "updatedAt": "2026-12-22T17:54:06.415Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -643,7 +643,12 @@
       "logo": "uploads/logos/modde-gaming-mxt8qky4.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "Beneficio 20%",
+          "descripcion": ""
+        }
+      ]
     },
     {
       "id": "mcdonald-s",
