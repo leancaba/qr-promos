@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:46:43.390Z",
+  "updatedAt": "2026-12-22T17:46:48.826Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -434,7 +434,7 @@
       "rubro": "Belleza",
       "logo": "uploads/logos/tijeritas-mxta5m84pc0.webp",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "15% en servicios (con cualquier método de pago) para los inscriptos.",
