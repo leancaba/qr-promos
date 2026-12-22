@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:42:58.589Z",
+  "updatedAt": "2026-12-22T19:43:40.105Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1088,6 +1088,20 @@
       "logoUrl": "",
       "oculto": false,
       "promos": []
+    },
+    {
+      "id": "terra-pizzas-mxz41",
+      "nombre": "Terra Pizzas",
+      "rubro": "Gastronomía",
+      "logo": "",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "10 % de descuento",
+          "descripcion": ""
+        }
+      ]
     }
   ]
 }
