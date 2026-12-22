@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:46:29.761Z",
+  "updatedAt": "2026-12-22T17:46:35.604Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -971,7 +971,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/betos-mxt8r5zi.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "Lomito Betos",
