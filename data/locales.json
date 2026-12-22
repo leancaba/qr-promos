@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:57:22.376Z",
+  "updatedAt": "2026-12-22T17:57:47.269Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -21,7 +21,12 @@
       "logo": "uploads/logos/jumbalay-mxt8pr70.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "10% efectivo conservas 3kilos",
+          "descripcion": ""
+        }
+      ]
     },
     {
       "id": "cover-by-soul",
