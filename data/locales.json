@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:46:35.604Z",
+  "updatedAt": "2026-12-22T17:46:43.390Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -574,7 +574,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/pampero-mxt8qky4.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "Promo en efectivo / transferencia * 15 % dto para Diciembre *20 % dto para Enero.",
