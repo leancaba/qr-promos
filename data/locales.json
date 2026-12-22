@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:55:26.905Z",
+  "updatedAt": "2026-12-22T17:56:41.233Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1041,6 +1041,20 @@
       "logoUrl": "",
       "oculto": true,
       "promos": []
+    },
+    {
+      "id": "equus-mxz07",
+      "nombre": "Equus",
+      "rubro": "Moda Hombre",
+      "logo": "",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "20% de descuento",
+          "descripcion": "No acumulable con otras promociones"
+        }
+      ]
     }
   ]
 }
