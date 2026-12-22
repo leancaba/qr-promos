@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:02:21.671Z",
+  "updatedAt": "2026-12-22T18:04:33.530Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1018,7 +1018,12 @@
       "logo": "uploads/logos/ave-caesar-mxt8r5zi.png",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "10% contado o transferencia",
+          "descripcion": ""
+        }
+      ]
     },
     {
       "id": "47-street",
