@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:58:07.088Z",
+  "updatedAt": "2026-12-22T18:02:21.671Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1017,7 +1017,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/ave-caesar-mxt8r5zi.png",
       "logoUrl": "",
-      "oculto": true,
+      "oculto": false,
       "promos": []
     },
     {
