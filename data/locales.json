@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:43:21.648Z",
+  "updatedAt": "2026-12-23T13:43:53.264Z",
   "banner": {
     "desktop": "",
     "mobile": ""
@@ -1084,7 +1084,7 @@
       "id": "terra-pizzas-mxz41",
       "nombre": "Terra Pizzas",
       "rubro": "Gastronomía",
-      "logo": "",
+      "logo": "uploads/logos/terra-pizzas-my06ma1l15n.webp",
       "logoUrl": "",
       "oculto": false,
       "promos": [
